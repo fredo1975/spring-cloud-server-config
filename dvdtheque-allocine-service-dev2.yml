@@ -52,7 +52,7 @@ eureka:
 fichefilm:
   parsing:
     page: 2000
-    cron: 0 45 10 * * ?
+    cron: 0 45 23 * * ?
     
 hazelcast:
   cluster-name: hazelcast-allocine-dev
